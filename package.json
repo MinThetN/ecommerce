@@ -14,7 +14,7 @@
     "@stripe/stripe-js": "^5.7.0",
     "@tailwindcss/postcss": "^4.0.8",
     "framer-motion": "^12.4.7",
-    "next": "^15.1.7",
+    "next": "15.1.11",
     "next-sanity": "^9.8.59",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
